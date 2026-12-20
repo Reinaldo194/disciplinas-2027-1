@@ -1,0 +1,77 @@
+﻿ordem;curso;disciplina;horario;ch;professor;sala;componente;base
+1;Matemática;Álgebra Linear;21532/41532/61532;96;Thais Silva do Nascimento;;Álgebra Linear;PPC do curso
+2;Matemática;Análise na Reta;21332/41332;64;Daniella Porto;;Análise na Reta;PPC do curso
+3;Matemática;Cálculo Diferencial e Integral I;21332/41332/61332;96;Carlos Antônio Dornellas;;Cálculo Diferencial e Integral I;PPC do curso
+4;Matemática;Cálculo Diferencial e Integral II;21332/41332/61332;96;Adimar Moretti Junior;;Cálculo Diferencial e Integral II;PPC do curso
+5;Matemática;Cálculo Diferencial e Integral III;21332/41332/61332;96;Luciano Manoel da Silva;;Cálculo Diferencial e Integral III;PPC do curso
+6;Matemática + Engenharia Civil;Cálculo Numérico;21332/41332;64;André Krindges;;Cálculo Numérico;PPC do curso
+7;Matemática;Construções Geométricas;31532;32;Beatris Carila da Silva;;Construções Geométricas;PPC do curso
+8;Matemática;Didática da Matemática;31532/61532;64;Djeison Benetti;;Didática da Matemática;PPC do curso
+9;Matemática;Educação Financeira;21532/41532;64;Aldi Nestor de Souza;;Educação Financeira;PPC do curso
+10;Matemática;Educação Matemática I;21533/41533;96;Vinicius Machado Pereira dos Santos;;Educação Matemática I;PPC do curso
+11;Matemática;Educação Matemática II;31533/51533;96;Demilson Benedito do Nascimento;;Educação Matemática II;PPC do curso
+12;Matemática;Educação Matemática III;31533/51533;96;Ana Fanny Benzi de Oliveira Bastos;;Educação Matemática III;PPC do curso
+13;Matemática;Equações Diferenciais Ordinárias;21332/41332;64;Anna Ligia Oenning Soares;;Equações Diferenciais Ordinárias;PPC do curso
+14;Matemática;Estruturas Algébricas I;31332/51332;64;Pedro Manuel Sanchez Aguilar;;Estruturas Algébricas I;PPC do curso
+15;Matemática;Estruturas Algébricas II;31332/51332;64;Martinho da Costa Araújo;;Estruturas Algébricas II;PPC do curso
+16;Matemática;Fundamentos da Matemática I: Números e Funções;21332/41332/61332;96;Reinaldo de Marchi;;Fundamentos da Matemática I: Números e Funções;PPC do curso
+17;Matemática;Fundamentos da Matemática II: Geometria Euclidiana;31332/61532;64;Hector Flores Callisaya;;Fundamentos da Matemática II: Geometria Euclidiana;PPC do curso
+18;Matemática;Fundamentos da Matemática III: Análise Combinatória;31332/51332;64;Fernanda Palhares Maringolo Sekimura;;Fundamentos da Matemática III: Análise Combinatória;PPC do curso
+19;Matemática;História e Filosofia da Matemática;31332/51332;64;Edivagner Souza dos Santos;;História e Filosofia da Matemática;PPC do curso
+20;Matemática;Metodologia do Trabalho Científico;21532;32;Ana Fanny Benzi de Oliveira Bastos;;Metodologia do Trabalho Científico;PPC do curso
+21;Matemática;Modelagem Matemática;31332/51332;64;Moiseis dos Santos Cecconello;;Modelagem Matemática;PPC do curso
+22;Matemática;Práticas de Tecnologias para o Ensino de Matemática I;31332/51332;64;Sérgio Antonio Wielewski;;Práticas de Tecnologias para o Ensino de Matemática I;PPC do curso
+23;Matemática;Práticas de Tecnologias para o Ensino de Matemática II;31532/51532;64;Frederico José Andries Lopes;;Práticas de Tecnologias para o Ensino de Matemática II;PPC do curso
+24;Matemática;Práticas para o Ensino de Matemática;21332/41334;96;Luzia Aparecida Palaro;;Práticas para o Ensino de Matemática;PPC do curso
+25;Matemática;TCC I;31731/51731;32;Vinicius Machado Pereira dos Santos;;TCC I;PPC do curso
+26;Matemática;TCC II;21731/41731;32;Wanderson Tenório;;TCC II;PPC do curso
+27;Matemática;Vetores e Geometria Analítica B;21532/41532/61532;96;Leidy Diane Wolmuth;;Vetores e Geometria Analítica B;PPC do curso
+28;Matemática;Estágio Supervisionado I;;80;Luzia Aparecida Palaro;;Estágio Supervisionado I;PPC do curso
+29;Matemática;Estágio Supervisionado II;;80;Sérgio Antonio Wielewski;;Estágio Supervisionado II;PPC do curso
+30;Matemática;Estágio Supervisionado III;;80;Gladys Denise Wielewski;;Estágio Supervisionado III;PPC do curso
+31;Agronomia;Pré-Cálculo;41532;32;Leidy Diane Wolmuth;;Pré-Cálculo;Resolução 389/2023
+32;Agronomia;Cálculo I;50734;64;Ana Fanny Benzi de Oliveira Bastos;;Cálculo I;Resolução 389/2023
+33;Ciências Biológicas Bacharelado;Cálculo I;20734;64;Djeison Benetti;;Introdução ao Cálculo;Resolução 389/2023
+34;Ciência e Tecnologia de Alimentos;Introdução ao Cálculo;31804;64;André Krindges;;Cálculo I;Resolução 389/2023
+35;Ciência da Computação;Cálculo I;31332/51332/61332;96;Juan Carlos Rocha Barriga;;Cálculo Diferencial e Integral I;PPC do curso
+36;Ciência da Computação;Vetores e Geometria Analítica A;31532/51532;64;Carlos Antônio Dornellas;;Vetores e Geometria Analítica A;PPC do curso
+37;Engenharia Civil;Vetores e Geometria Analítica A;20932/40732;64;Edivagner Souza dos Santos;;Vetores e Geometria Analítica A;PPC do curso
+38;Engenharia Civil;Cálculo I;40932/60732;64;Edivagner Souza dos Santos;;Cálculo I;PPC do curso
+39;Engenharia Civil;Cálculo II;41532/51532;64;Miguel Roberto Nuñez Chavez;;Cálculo II;PPC do curso
+40;Engenharia Civil + Engenharia Elétrica;Cálculo III;20732/40932;64;Emilio de Carvalho;;Cálculo III;PPC do curso
+41;Engenharia Elétrica;Cálculo Diferencial e Integral I;20732/40932;64;Wanderson Tenório;;Cálculo I;Resolução 389/2023
+42;Engenharia Elétrica;Cálculo Diferencial e Integral II;20732/40932;64;Edmilson Paulo de Oliveira;;Cálculo II;Resolução 389/2023
+43;Engenharia Elétrica;Cálculo IV;40732/50932;64;Edmilson Paulo de Oliveira;;Equações Diferenciais Ordinárias;Resolução 389/2023
+44;Engenharia Elétrica;Vetores e Geometria Analítica;20932/50732;64;Juan Carlos Rocha Barriga;;Vetores e Geometria Analítica A;Resolução 389/2023
+45;Engenharia Elétrica + Física Licenciatura;Introdução à Álgebra Linear;20932/40732;64;João de Sousa;;Álgebra Linear I;Resolução 389/2023
+46;Engenharia Florestal;Cálculo Diferencial e Integral;20734;64;;;Cálculo I;Resolução 389/2023
+47;Engenharia Florestal;Geometria Analítica e Álgebra Linear;61334;64;;;Álgebra Linear I;Resolução 389/2023
+48;Engenharia Sanitária;Cálculo Diferencial e Integral I;20732/51802;64;;;Cálculo I;Resolução 389/2023
+49;Engenharia Sanitária;Cálculo Diferencial e Integral II;51332/61332;64;Frederico José Andries Lopes;;Cálculo II;Resolução 389/2023
+50;Engenharia Sanitária;Vetores e Geometria Analítica A;20932/50732;64;Edmilson Paulo de Oliveira;;Vetores e Geometria Analítica A;Resolução 389/2023
+51;Engenharia Sanitária;Álgebra Linear I;41332/61532;64;;;Álgebra Linear I;Resolução 389/2023
+52;Estatística;Introdução à Álgebra Linear;51904;64;Martinho da Costa Araújo;;Álgebra Linear I;PPC do curso
+53;Estatística;Cálculo III;41904/61902;96;Adimar Moretti Junior;;Cálculo Diferencial e Integral III;PPC do curso
+54;Estatística;Cálculo I;41904/61902;96;Emilio de Carvalho;;Cálculo Diferencial e Integral I;PPC do curso
+55;Estatística;Vetores e Geometria Analítica B;21904/62102;96;Emilio de Carvalho;;Vetores e Geometria Analítica B;PPC do curso
+56;Física Bacharelado + Física Licenciatura;Cálculo I;20732/40932/60732;96;Demilson Benedito do Nascimento;;Cálculo Diferencial e Integral I;Resolução 389/2023
+57;Física Bacharelado + Física Licenciatura;Cálculo II;20732/40932/60732;96;Beatris Carila da Silva;;Cálculo Diferencial e Integral II;Resolução 389/2023
+58;Física Bacharelado + Física Licenciatura;Cálculo III;20732/40932/60732;96;Luciano Manoel da Silva;;Cálculo Diferencial e Integral III;Resolução 389/2023
+59;Física Bacharelado + Física Licenciatura;Equações Diferenciais;40932/60732;64;Anna Ligia Oenning Soares;;Equações Diferenciais Ordinárias;Resolução 389/2023
+60;Física Bacharelado;Fundamentos da Matemática I: Números e Funções;20932/40932/60932;96;Fernanda Palhares Maringolo Sekimura;;Fundamentos da Matemática I: Números e Funções;A confirmar
+61;Física Bacharelado;Vetores e Geometria Analítica;20732/40732;64;Aldi Nestor de Souza;;Vetores e Geometria Analítica A;A confirmar
+62;Física Bacharelado;Álgebra Linear;20932/40732/60932;96;Daniella Porto;;Álgebra Linear;A confirmar
+63;Física Licenciatura;Álgebra Linear II;20932/40732;64;Saulo Alves de Araujo;;Álgebra Linear II;Resolução 389/2023
+64;Geologia;Introdução ao Cálculo;40734;64;Juan Carlos Rocha Barriga;;Introdução ao Cálculo;A confirmar
+65;Química Licenciatura;Cálculo I;21332/51332;64;Ruikson Sillas de Oliveira Nunes;;Cálculo I;A confirmar
+66;Química Bacharelado;Vetores e Geometria Analítica;41532/51332;64;Saulo Alves de Araujo;;Vetores e Geometria Analítica A;A confirmar
+67;Química Bacharelado;Cálculo Diferencial e Integral I;31832/51832;64;Hector Flores Callisaya;;Cálculo I;A confirmar
+68;Química Bacharelado + Química Licenciatura;Cálculo Diferencial e Integral II;31832/41832;64;Miguel Roberto Nuñez Chavez;;Cálculo II;A confirmar
+69;Química Bacharelado;Cálculo Diferencial e Integral III;41832/61532;64;Saulo Alves de Araujo;;Cálculo III;A confirmar
+70;Sistemas de Informação;Pré-Cálculo;51902;32;Vinicius Machado Pereira dos Santos;;Pré-Cálculo;A confirmar
+71;Zootecnia;Pré-Cálculo;60732;32;Daniella Porto;;Pré-Cálculo;A confirmar
+72;PROFMAT;Resolução de Problemas;;64;Thais Silva do Nascimento;;;
+73;PROFMAT;MA 12 - Matemática Discreta;;64;Wanderson Tenório;;;
+74;PROFMAT;MA 11 - Números e Funções Reais;;64;Reinaldo de Marchi;;;
+75;PROFMAT;MA 37 - Modelagem Matemática;;64;Moiseis dos Santos Cecconello;;;
+76;PROFMAT;MA 22 - Fundamentos de Cálculo;;64;Ruikson Sillas de Oliveira Nunes;;;
