@@ -219,10 +219,11 @@ function docente(nome){
   return b;
 }
 
-// Art. 8º da Resolução Consepe 83/2017: conteúdo análogo e pelo menos 75% da carga horária.
+// Ementa equivalente e mesma carga horária. A Resolução Consepe 83/2017 (art. 8º) aceitaria também
+// turmas maiores (96 h por 64 h), mas ninguém vai cursar horas a mais, então elas não são sugeridas.
 // Devolve '' se a turma `d` não serve para quem precisa de `alvo`.
 function compatibilidade(d, alvo){
-  if (d === alvo || !d.componente || !alvo.componente || +d.ch < 0.75 * +alvo.ch) return '';
+  if (d === alvo || !d.componente || !alvo.componente || +d.ch !== +alvo.ch) return '';
   if (d.componente === alvo.componente) return 'igual';
   return componentes.get(d.componente)?.cobre.includes(alvo.componente) ? 'amplo' : '';
 }
@@ -279,8 +280,7 @@ function referencia(alvo){
   caixa.replaceChildren(
     el('h2','',`Turmas compatíveis com ${alvo.disciplina} (${alvo.cursos.join(', ')}, ${alvo.ch} h)`),
     ementa,
-    el('p','','Critério: ementa equivalente e carga horária de pelo menos 75% da exigida, ou seja, '
-      + Math.ceil(0.75 * alvo.ch) + ' h ou mais. Bases: ', link('Resolução Consepe 83/2017','2017/csp/83.doc'),
+    el('p','',`Critério: ementa equivalente e a mesma carga horária (${alvo.ch} h). Bases: `, link('Resolução Consepe 83/2017','2017/csp/83.doc'),
       ', art. 8º, e ', link('Resolução Consepe 389/2023','2023/csp/389.doc'), '.'),
     el('p','','Esta lista é só uma orientação. Quem decide o aproveitamento é o Colegiado do seu curso: peça a autorização antes de se matricular.'));
 }
@@ -351,7 +351,7 @@ function semana(itens){
 function semResultado(alvo){
   if (!alvo) return el('p','vazio','Nenhuma disciplina corresponde aos filtros escolhidos.');
   const n = compativeis(alvo).length;
-  if (!n) return el('p','vazio','O Departamento não oferece outra turma compatível com esta disciplina em 2027/1.');
+  if (!n) return el('p','vazio','O Departamento não oferece outra turma compatível com esta disciplina, com a mesma carga horária, em 2027/1.');
   const b = el('button','nome','Mostrar todas as compatíveis');
   b.onclick = () => { for (const i of CAMPOS) if (i !== 'compat') $(i).value = ''; mostrar(); };
   return el('p','vazio', 'Os outros filtros escondem ' + (n === 1 ? 'a turma compatível. ' : `as ${n} turmas compatíveis. `), b);

@@ -18,10 +18,12 @@ Tudo o que aparece na página vem de `dados/disciplinas.csv`. No GitHub, abra o 
 
 ## Filtro "Compatível com"
 
-Uma turma serve para outra quando as duas condições valem (Resolução Consepe 83/2017, art. 8º):
+Uma turma serve para outra quando as duas condições valem:
 
 1. as duas têm o mesmo `componente`, ou o componente da turma cursada traz o outro na coluna `cobre` de `dados/componentes.csv`;
-2. a carga horária da turma cursada é de pelo menos 75% da exigida. Por isso 96 h serve para 64 h, mas 64 h não serve para 96 h.
+2. as duas têm a mesma carga horária.
+
+A Resolução Consepe 83/2017 (art. 8º) pede só 75% da carga horária e aceitaria 96 h no lugar de 64 h. A página não sugere esses casos, porque o estudante cursaria 32 h a mais.
 
 Os componentes e as ementas vêm da Resolução Consepe 389/2023 (Anexos II e III) e do PPC da Matemática. A coluna `cobre` foi preenchida comparando as ementas e deve ser conferida pelo Departamento.
 
