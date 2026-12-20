@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disciplinas 2027/1 · Departamento de Matemática · UFMT</title>
+<meta name="description" content="Disciplinas, horários, docentes e salas do Departamento de Matemática da UFMT no semestre 2027/1.">
+<style>
+:root{
+  color-scheme:light dark;
+  --fundo:#f6f7f9; --papel:#fff; --texto:#1b2430; --suave:#566273; --linha:#d9dee6;
+  --acento:#0b4f8a; --sobre-acento:#fff; --realce:#e8f0f8; --aviso:#8a4b00; --aviso-fundo:#fdf1df;
+}
+@media (prefers-color-scheme:dark){:root{
+  --fundo:#12161c; --papel:#1a2029; --texto:#e6eaf0; --suave:#a3aebd; --linha:#303947;
+  --acento:#8cc0f0; --sobre-acento:#10202f; --realce:#22303f; --aviso:#f2c078; --aviso-fundo:#3a2c17;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.5 system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.miolo{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:32px 0 20px}
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 4px;text-wrap:balance}
+header p{margin:0;color:var(--suave)}
+[hidden]{display:none!important}
+
+.filtros{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:16px}
+.filtros label{grid-column:span 2}
+.filtros label.curto{grid-column:span 1}
+.filtros label.compat{grid-column:span 4}
+.filtros label{font-size:.85rem;color:var(--suave);display:block;min-width:0}
+input,select{width:100%;margin-top:4px;padding:9px 10px;font:inherit;color:var(--texto);background:var(--papel);border:1px solid var(--linha);border-radius:6px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+
+.barra{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px}
+.barra output{flex:1;min-width:150px;color:var(--suave)}
+.modo{display:flex;border:1px solid var(--linha);border-radius:6px;overflow:hidden}
+.modo button{border:0;background:var(--papel);color:var(--texto);padding:8px 14px}
+.modo button[aria-pressed=true]{background:var(--acento);color:var(--sobre-acento)}
+.acao{border:1px solid var(--linha);background:var(--papel);color:var(--texto);border-radius:6px;padding:8px 14px}
+
+table{width:100%;border-collapse:collapse;background:var(--papel);border:1px solid var(--linha)}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--linha)}
+th{font-size:.85rem;color:var(--suave);font-weight:600}
+tbody tr:hover{background:var(--realce)}
+td.disc{font-weight:600}
+.encontro{display:block;white-space:nowrap;font-variant-numeric:tabular-nums}
+.encontro b{display:inline-block;min-width:4.6em;font-weight:500}
+.ch{white-space:nowrap}
+.pendente{color:var(--aviso);background:var(--aviso-fundo);border-radius:4px;padding:1px 7px;font-size:.88rem;white-space:nowrap}
+.nome{background:none;border:0;padding:0;color:var(--acento);text-align:left}
+.nome:hover{text-decoration:underline}
+.ver-compat{font-size:.88rem;font-weight:400}
+.nota{display:block;font-size:.88rem;font-weight:400;color:var(--suave)}
+
+.referencia{background:var(--papel);border:1px solid var(--linha);border-radius:6px;padding:16px 18px;margin-bottom:12px}
+.referencia h2{font-size:1.15rem;line-height:1.3;margin:0 0 6px;text-wrap:balance}
+.referencia p{margin:0 0 8px;max-width:85ch}
+.referencia p:last-child{margin:0}
+a{color:var(--acento)}
+
+.semana{display:grid;gap:12px;align-items:start}
+.dia{background:var(--papel);border:1px solid var(--linha);border-radius:6px;min-width:0}
+.dia h2{font-size:1rem;margin:0;padding:10px 12px;border-bottom:1px solid var(--linha)}
+.dia h3{font-size:.85rem;font-weight:600;color:var(--suave);margin:0;padding:10px 12px 0}
+.aula{padding:8px 12px;font-size:.9rem;line-height:1.4;overflow-wrap:break-word}
+.aula+.aula{border-top:1px solid var(--linha)}
+.aula strong,.aula span{display:block}
+.aula .hora{font-variant-numeric:tabular-nums;color:var(--acento);font-weight:600}
+.aula .curso{color:var(--suave)}
+.aula .pendente{display:inline-block;margin-top:2px}
+.sem-horario{margin-top:12px}
+.vazio{background:var(--papel);border:1px solid var(--linha);border-radius:6px;padding:28px;text-align:center}
+footer{color:var(--suave);font-size:.88rem;padding:24px 0 40px}
+footer p{margin:0 0 4px}
+
+@media (max-width:900px){
+  .filtros{grid-template-columns:1fr 1fr}
+  .filtros label,.filtros label.curto{grid-column:span 1}
+  .filtros label.largo,.filtros label.compat{grid-column:1/-1}
+  .semana{grid-template-columns:1fr!important}
+}
+@media (max-width:760px){
+  thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  table,tbody,tr,td{display:block}
+  table{border:0;background:none}
+  tr{background:var(--papel);border:1px solid var(--linha);border-radius:6px;margin-bottom:10px;padding:10px 14px}
+  td{border:0;padding:3px 0;display:grid;grid-template-columns:6.2em 1fr;gap:8px}
+  td::before{content:attr(data-r);color:var(--suave);font-size:.85rem;font-weight:400}
+  td.disc{display:block;font-size:1.05rem}
+  td.disc::before{content:none}
+}
+@media print{
+  :root{--fundo:#fff;--papel:#fff;--texto:#000;--suave:#333;--linha:#bbb;--acento:#000;--aviso:#000;--aviso-fundo:#fff}
+  .filtros,.modo,.acao{display:none}
+  body{font-size:11px}
+  .miolo{max-width:none;padding:0}
+  header{padding:0 0 8px}
+  th,td{padding:4px 6px}
+  tr,.aula{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="miolo">
+  <header>
+    <h1>Disciplinas do semestre 2027/1</h1>
+    <p>Departamento de Matemática, IME/UFMT</p>
+  </header>
+
+  <main>
+    <div class="filtros" role="search">
+      <label class="largo">Buscar
+        <input id="busca" type="search" placeholder="Disciplina, docente, curso ou sala" autocomplete="off">
+      </label>
+      <label>Curso <select id="curso"><option value="">Todos</option></select></label>
+      <label>Docente <select id="docente"><option value="">Todos</option></select></label>
+      <label class="largo compat">Compatível com <select id="compat"><option value="">Escolha a disciplina que você precisa cursar</option></select></label>
+      <label class="curto">Dia <select id="dia"><option value="">Todos</option></select></label>
+      <label class="curto">Turno
+        <select id="turno">
+          <option value="">Todos</option><option>Manhã</option><option>Tarde</option><option>Noite</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="barra">
+      <output id="total" aria-live="polite">Carregando…</output>
+      <button class="acao" id="limpar" hidden>Limpar filtros</button>
+      <div class="modo" role="group" aria-label="Modo de exibição">
+        <button id="ver-lista" aria-pressed="true">Lista</button>
+        <button id="ver-semana" aria-pressed="false">Semana</button>
+      </div>
+      <button class="acao" id="imprimir">Imprimir</button>
+    </div>
+
+    <section class="referencia" id="referencia" aria-live="polite" hidden></section>
+    <div id="resultado"></div>
+    <noscript><p class="vazio">Esta página precisa de JavaScript para mostrar as disciplinas.</p></noscript>
+  </main>
+
+  <footer>
+    <p>Distribuição de encargos aprovada na 11ª Reunião Ordinária do Departamento, em 15 de dezembro de 2026.</p>
+    <p>Horários, docentes e salas podem mudar até o início do semestre.</p>
+  </footer>
+</div>
+
+<script>
+const DIAS = {2:'Segunda',3:'Terça',4:'Quarta',5:'Quinta',6:'Sexta',7:'Sábado'};
+const TURNOS = ['Manhã','Tarde','Noite'];
+const $ = id => document.getElementById(id);
+const CAMPOS = ['busca','curso','docente','compat','dia','turno'];
+const RES = 'https://sistemas.ufmt.br/ufmt.resolucao/files/';
+let dados = [], componentes = new Map(), modo = 'lista';
+
+const limpo = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const alfabetica = (a,b) => a.localeCompare(b,'pt-BR');
+
+function el(tag, classe, ...filhos){
+  const e = document.createElement(tag);
+  if (classe) e.className = classe;
+  e.append(...filhos);
+  return e;
+}
+
+// Aceita CSV com ; ou , e campos entre aspas.
+function lerCSV(texto){
+  texto = texto.replace(/^\uFEFF/,'');
+  const cab = texto.split(/\r?\n/,1)[0];
+  const sep = cab.includes(';') ? ';' : ',';
+  const linhas = []; let linha = [], campo = '', aspas = false;
+  for (let i = 0; i < texto.length; i++){
+    const c = texto[i];
+    if (aspas){
+      if (c === '"' && texto[i+1] === '"'){ campo += '"'; i++; }
+      else if (c === '"') aspas = false;
+      else campo += c;
+    }
+    else if (c === '"') aspas = true;
+    else if (c === sep){ linha.push(campo); campo = ''; }
+    else if (c === '\n'){ linha.push(campo); linhas.push(linha); linha = []; campo = ''; }
+    else if (c !== '\r') campo += c;
+  }
+  if (campo || linha.length){ linha.push(campo); linhas.push(linha); }
+  const nomes = linhas.shift().map(s => s.trim().toLowerCase());
+  return linhas.filter(l => l.some(v => v.trim()))
+    .map(l => Object.fromEntries(nomes.map((n,i) => [n,(l[i]||'').trim()])));
+}
+
+const hhmm = m => String(Math.floor(m/60)).padStart(2,'0') + ':' + String(m%60).padStart(2,'0');
+
+// 21332 = segunda (2), 13:30 (133), 2 horas-aula. O 4º dígito é a dezena dos minutos.
+function lerHorario(codigo, salas){
+  return codigo.split('/').map(s => s.trim()).filter(Boolean).map((c,i) => {
+    const m = /^([2-7])(\d\d)(\d)(\d)$/.exec(c);
+    const sala = (salas.length > 1 ? salas[i] : salas[0]) || '';
+    if (!m) return {codigo:c, sala};
+    const ini = +m[2]*60 + +m[3]*10;
+    return {codigo:c, sala, dia:m[1], ini, fim: ini + 60*m[4],
+            turno: ini < 720 ? 'Manhã' : ini < 1080 ? 'Tarde' : 'Noite'};
+  });
+}
+
+function preparar(r){
+  const salas = (r.sala||'').split('/').map(s => s.trim());
+  const d = {...r, cursos: r.curso.split(' + ').map(s => s.trim()), encontros: lerHorario(r.horario||'', salas),
+             salas: [...new Set(salas.filter(Boolean))]};
+  d.indice = limpo([r.disciplina, r.curso, r.professor || 'a designar', r.sala || 'a definir', r.horario].join(' '));
+  return d;
+}
+
+const pendente = t => el('span','pendente',t);
+
+function docente(nome){
+  if (!nome) return pendente('A designar');
+  const b = el('button','nome',nome);
+  b.title = 'Ver as disciplinas de ' + nome;
+  b.onclick = () => { $('docente').value = nome; mostrar(); };
+  return b;
+}
+
+// Art. 8º da Resolução Consepe 83/2017: conteúdo análogo e pelo menos 75% da carga horária.
+// Devolve '' se a turma `d` não serve para quem precisa de `alvo`.
+function compatibilidade(d, alvo){
+  if (d === alvo || !d.componente || !alvo.componente || +d.ch < 0.75 * +alvo.ch) return '';
+  if (d.componente === alvo.componente) return 'igual';
+  return componentes.get(d.componente)?.cobre.includes(alvo.componente) ? 'amplo' : '';
+}
+const compativeis = alvo => dados.filter(d => compatibilidade(d, alvo));
+const alvoAtual = () => dados.find(d => d.ordem === $('compat').value);
+const aConfirmar = d => limpo(d.base || '') === 'a confirmar';
+
+function filtrar(){
+  const termos = limpo($('busca').value).split(/\s+/).filter(Boolean);
+  const [curso, doc, dia, turno] = ['curso','docente','dia','turno'].map(i => $(i).value);
+  const alvo = alvoAtual();
+  const serve = e => (!dia || e.dia === dia) && (!turno || e.turno === turno);
+  return dados.filter(d =>
+    termos.every(t => d.indice.includes(t)) &&
+    (!alvo || compatibilidade(d, alvo)) &&
+    (!curso || d.cursos.includes(curso)) &&
+    (!doc || (doc === '?' ? !d.professor : d.professor === doc)) &&
+    ((!dia && !turno) || d.encontros.some(serve))
+  ).map(d => ({d, encontros: d.encontros.filter(serve)}));
+}
+
+function verCompativeis(d){
+  const n = compativeis(d).length;
+  if (!n) return '';
+  const b = el('button','nome ver-compat', n === 1 ? 'Ver 1 turma compatível' : `Ver ${n} turmas compatíveis`);
+  b.onclick = () => {
+    for (const i of CAMPOS) $(i).value = '';
+    $('compat').value = d.ordem;
+    mostrar();
+    $('referencia').scrollIntoView({block:'nearest'});
+  };
+  return b;
+}
+
+// Explica por que a turma aparece no resultado do filtro de compatibilidade.
+function motivo(d, alvo){
+  const c = componentes.get(d.componente);
+  const t = compatibilidade(d, alvo) === 'igual'
+    ? `Mesma ementa unificada (${d.componente})`
+    : `Ementa mais ampla (${d.componente}, ${d.ch} h): ${c.ementa}`;
+  const n = el('span','nota',t);
+  if (aConfirmar(d)) n.append(' ', pendente('Ementa a confirmar'));
+  return n;
+}
+
+function referencia(alvo){
+  const caixa = $('referencia');
+  caixa.hidden = !alvo;
+  if (!alvo) return;
+  const c = componentes.get(alvo.componente);
+  const link = (t, u) => { const a = el('a','',t); a.href = RES + u; return a; };
+  const ementa = el('p','', el('strong','','Ementa de referência: '), c?.ementa || 'não cadastrada.');
+  if (aConfirmar(alvo)) ementa.append(' ', pendente('Ementa a confirmar com o curso'));
+  caixa.replaceChildren(
+    el('h2','',`Turmas compatíveis com ${alvo.disciplina} (${alvo.cursos.join(', ')}, ${alvo.ch} h)`),
+    ementa,
+    el('p','','Critério: ementa equivalente e carga horária de pelo menos 75% da exigida, ou seja, '
+      + Math.ceil(0.75 * alvo.ch) + ' h ou mais. Bases: ', link('Resolução Consepe 83/2017','2017/csp/83.doc'),
+      ', art. 8º, e ', link('Resolução Consepe 389/2023','2023/csp/389.doc'), '.'),
+    el('p','','Esta lista é só uma orientação. Quem decide o aproveitamento é o Colegiado do seu curso: peça a autorização antes de se matricular.'));
+}
+
+function lista(itens){
+  const alvo = alvoAtual();
+  const corpo = el('tbody');
+  for (const {d} of itens){
+    const horario = el('div');
+    if (!d.encontros.length) horario.append(pendente('A definir'));
+    for (const e of d.encontros)
+      horario.append(el('span','encontro', ...(e.dia ? [el('b','',DIAS[e.dia]), ' ' + hhmm(e.ini) + '–' + hhmm(e.fim)] : [e.codigo])));
+    const sala = el('div');
+    if (!d.salas.length) sala.append(pendente('A definir'));
+    else if (d.salas.length === 1) sala.append(d.salas[0]);
+    else for (const e of d.encontros) sala.append(el('span','encontro', e.sala || 'A definir'));
+    const tr = el('tr');
+    for (const [rotulo, classe, conteudo] of [
+      ['Disciplina','disc',nomeDisciplina(d, alvo)], ['Curso','',d.cursos.join(', ')], ['Horário','',horario],
+      ['Docente','',docente(d.professor)], ['Sala','',sala], ['Carga horária','ch',d.ch + ' h']]){
+      const td = el('td',classe,conteudo); td.dataset.r = rotulo; tr.append(td);
+    }
+    corpo.append(tr);
+  }
+  const cab = el('tr');
+  for (const t of ['Disciplina','Curso','Horário','Docente','Sala','Carga horária']){
+    const th = el('th','',t); th.scope = 'col'; cab.append(th);
+  }
+  return el('table','', el('thead','',cab), corpo);
+}
+
+function nomeDisciplina(d, alvo){
+  return el('div','', d.disciplina, alvo ? motivo(d, alvo) : el('div','',verCompativeis(d)));
+}
+
+function aula(d, e){
+  const a = el('div','aula');
+  if (e) a.append(el('span','hora', hhmm(e.ini) + '–' + hhmm(e.fim)));
+  a.append(el('strong','',d.disciplina), el('span','curso',d.cursos.join(', ')), docente(d.professor));
+  const sala = e ? e.sala : d.salas.join(', ');
+  a.append(sala ? el('span','',sala) : el('div','',pendente('Sala a definir')));
+  return a;
+}
+
+function semana(itens){
+  const tudo = itens.flatMap(({d,encontros}) => encontros.filter(e => e.dia).map(e => ({d,e})));
+  const fixo = $('dia').value;
+  const dias = fixo ? [fixo] : Object.keys(DIAS).filter(k => k < 7 || tudo.some(x => x.e.dia === k));
+  const grade = el('div','semana');
+  grade.style.gridTemplateColumns = `repeat(${dias.length},minmax(0,1fr))`;
+  for (const k of dias){
+    const col = el('section','dia', el('h2','',DIAS[k]));
+    const doDia = tudo.filter(x => x.e.dia === k)
+      .sort((a,b) => a.e.ini - b.e.ini || alfabetica(a.d.disciplina,b.d.disciplina));
+    for (const t of TURNOS){
+      const grupo = doDia.filter(x => x.e.turno === t);
+      if (grupo.length) col.append(el('h3','',t), ...grupo.map(x => aula(x.d,x.e)));
+    }
+    if (!doDia.length) col.append(el('div','aula','Sem aulas'));
+    grade.append(col);
+  }
+  const caixa = el('div','',grade);
+  const sem = itens.filter(({d}) => !d.encontros.some(e => e.dia));
+  if (sem.length) caixa.append(el('section','dia sem-horario', el('h2','','Horário a definir'), ...sem.map(x => aula(x.d))));
+  return caixa;
+}
+
+function semResultado(alvo){
+  if (!alvo) return el('p','vazio','Nenhuma disciplina corresponde aos filtros escolhidos.');
+  const n = compativeis(alvo).length;
+  if (!n) return el('p','vazio','O Departamento não oferece outra turma compatível com esta disciplina em 2027/1.');
+  const b = el('button','nome','Mostrar todas as compatíveis');
+  b.onclick = () => { for (const i of CAMPOS) if (i !== 'compat') $(i).value = ''; mostrar(); };
+  return el('p','vazio', 'Os outros filtros escondem ' + (n === 1 ? 'a turma compatível. ' : `as ${n} turmas compatíveis. `), b);
+}
+
+function mostrar(){
+  const itens = filtrar();
+  const ativo = CAMPOS.some(i => $(i).value);
+  const alvo = alvoAtual();
+  referencia(alvo);
+  $('total').textContent = itens.length === 1 ? '1 disciplina' : itens.length + ' disciplinas';
+  $('limpar').hidden = !ativo;
+  $('ver-lista').setAttribute('aria-pressed', modo === 'lista');
+  $('ver-semana').setAttribute('aria-pressed', modo === 'semana');
+  $('resultado').replaceChildren(
+    !itens.length ? semResultado(alvo)
+    : modo === 'lista' ? lista(itens) : semana(itens));
+  // Guarda os filtros no endereço, para que a consulta possa ser compartilhada.
+  const q = new URLSearchParams();
+  for (const i of CAMPOS) if ($(i).value) q.set(i, $(i).value);
+  if (modo === 'semana') q.set('ver','semana');
+  history.replaceState(null,'', q.size ? '?' + q : location.pathname);
+}
+
+function opcoes(id, pares){ for (const [v,t] of pares) $(id).append(new Option(t,v)); }
+
+async function baixar(arquivo){
+  const r = await fetch('dados/' + arquivo, {cache:'no-cache'});
+  if (!r.ok) throw new Error(arquivo + ': HTTP ' + r.status);
+  const bytes = await r.arrayBuffer();
+  let texto;
+  try { texto = new TextDecoder('utf-8',{fatal:true}).decode(bytes); }
+  catch { texto = new TextDecoder('windows-1252').decode(bytes); } // CSV salvo pelo Excel
+  return lerCSV(texto);
+}
+
+async function iniciar(){
+  const [disciplinas, comps] = await Promise.all([baixar('disciplinas.csv'), baixar('componentes.csv')]);
+  dados = disciplinas.map(preparar);
+  componentes = new Map(comps.map(c => [c.componente, {...c, cobre: c.cobre.split(' + ').map(s => s.trim()).filter(Boolean)}]));
+
+  opcoes('curso', [...new Set(dados.flatMap(d => d.cursos))].sort(alfabetica).map(c => [c,c]));
+  opcoes('docente', [...new Set(dados.map(d => d.professor).filter(Boolean))].sort(alfabetica).map(c => [c,c]));
+  if (dados.some(d => !d.professor)) opcoes('docente', [['?','A designar']]);
+  for (const c of [...new Set(dados.flatMap(d => d.cursos))].sort(alfabetica)){
+    const g = document.createElement('optgroup');
+    g.label = c;
+    for (const d of dados.filter(d => d.componente && d.cursos.includes(c)).sort((a,b) => alfabetica(a.disciplina,b.disciplina)))
+      g.append(new Option(`${d.disciplina} (${d.ch} h)`, d.ordem));
+    if (g.children.length) $('compat').append(g);
+  }
+  const usados = new Set(dados.flatMap(d => d.encontros.map(e => e.dia)));
+  opcoes('dia', Object.entries(DIAS).filter(([k]) => usados.has(k)));
+
+  const q = new URLSearchParams(location.search);
+  for (const i of CAMPOS) if (q.has(i)){
+    $(i).value = q.get(i);
+    if ($(i).selectedIndex === -1) $(i).value = '';
+  }
+  if (q.get('ver') === 'semana') modo = 'semana';
+
+  for (const i of CAMPOS) $(i).addEventListener('input', mostrar);
+  $('limpar').onclick = () => { for (const i of CAMPOS) $(i).value = ''; mostrar(); };
+  $('ver-lista').onclick = () => { modo = 'lista'; mostrar(); };
+  $('ver-semana').onclick = () => { modo = 'semana'; mostrar(); };
+  $('imprimir').onclick = () => print();
+  mostrar();
+}
+iniciar().catch(e => {
+  console.error(e);
+  $('total').textContent = '';
+  $('resultado').replaceChildren(el('p','vazio','Não foi possível carregar as disciplinas. Recarregue a página para tentar de novo.'));
+});
+</script>
+</body>
+</html>
